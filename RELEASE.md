@@ -2,6 +2,8 @@
 
 > **A simpler, redesigned interface — profiles that theme your Mac — and a prettier installer.**
 
+There is no history of version due to a change of account.
+
 v4 rethinks the interface around one idea: pick which profile shows on each screen, and the rest follows. A profile can now drive the **macOS system appearance** — light/dark, accent color, and (on macOS 26) the icon style — automatically on a single display. Desktop GIF also gets a **new app icon** and a cleaner drag-to-install **DMG**.
 
 ---

@@ -9,6 +9,41 @@
 
 ---
 
+## Installation
+
+### Download (recommended)
+
+1. Go to the [Releases](../../releases) page.
+2. Download the latest `DesktopGIF.dmg`.
+3. Open the DMG, drag **Desktop GIF.app** to `/Applications`.
+4. On first launch, macOS will probably refuse, saying it cannot verify the app. To allow it : 
+
+- Open the Apple menu, then **System Settings**, then **Privacy & Security** in the sidebar.
+- Scroll down to the **Security** section.
+- Click **Open Anyway** next to the message about NowPlayingGlass. (The button only shows for about an hour after you tried to open the app: if it is missing, try to open the app again first.)
+- Enter your Mac password, then click **OK**.
+
+### Build from source
+
+```bash
+git clone https://github.com/robespierreprime/DesktopGIF.git
+cd DesktopGIF
+open DesktopGif.xcodeproj
+```
+
+Select the `DesktopGif` scheme, choose **My Mac** as destination, then **Product → Run** (⌘R) or **Product → Archive** to produce a release build.
+
+> **Presets** are bundled as a folder reference (`Presets/`). When adding them in Xcode, use **Create folder references** so the directory structure is preserved — a flattened copy supports only a single preset.
+
+### Packaging a DMG
+
+```bash
+scripts/build-dmg.sh
+```
+
+Builds the Release configuration (unsigned) and produces a styled `dist/DesktopGIF.dmg` with a drag-to-**Applications** layout — Apple tools only (`hdiutil` + Finder), no dependencies. Drop a `background.png` / `VolumeIcon.icns` into `scripts/dmg/` to customize the window and volume icon. The app is **not** signed or notarized (that needs a paid Apple Developer account), so Gatekeeper warns on first launch.
+---
+
 ## Features
 
 - **Profiles** — a profile is a complete desktop setup: its GIFs, its groups, and one wallpaper. Create, duplicate, rename, and delete profiles from the *Profiles* tab.
@@ -40,37 +75,6 @@
 
 > **Why macOS 14 (Sonoma)?**
 > The app relies on `MenuBarExtra` (introduced in macOS 13) and several SwiftUI APIs — notably `onChange(of:initial:_:)` with two-parameter closure syntax and `@Observable`-adjacent patterns — that require macOS 14. `SMAppService` for Launch at Login also requires macOS 13+.
-
----
-
-## Installation
-
-### Download (recommended)
-
-1. Go to the [Releases](../../releases) page.
-2. Download the latest `DesktopGIF.dmg`.
-3. Open the DMG, drag **Desktop GIF.app** to `/Applications`.
-4. On first launch, macOS may ask to confirm opening an app from the internet — click **Open**.
-
-### Build from source
-
-```bash
-git clone https://github.com/robespierreprime/DesktopGIF.git
-cd DesktopGIF
-open DesktopGif.xcodeproj
-```
-
-Select the `DesktopGif` scheme, choose **My Mac** as destination, then **Product → Run** (⌘R) or **Product → Archive** to produce a release build.
-
-> **Presets** are bundled as a folder reference (`Presets/`). When adding them in Xcode, use **Create folder references** so the directory structure is preserved — a flattened copy supports only a single preset.
-
-### Packaging a DMG
-
-```bash
-scripts/build-dmg.sh
-```
-
-Builds the Release configuration (unsigned) and produces a styled `dist/DesktopGIF.dmg` with a drag-to-**Applications** layout — Apple tools only (`hdiutil` + Finder), no dependencies. Drop a `background.png` / `VolumeIcon.icns` into `scripts/dmg/` to customize the window and volume icon. The app is **not** signed or notarized (that needs a paid Apple Developer account), so Gatekeeper warns on first launch.
 
 ---
 
