@@ -42,6 +42,7 @@ scripts/build-dmg.sh
 ```
 
 Builds the Release configuration (unsigned) and produces a styled `dist/DesktopGIF.dmg` with a drag-to-**Applications** layout — Apple tools only (`hdiutil` + Finder), no dependencies. Drop a `background.png` / `VolumeIcon.icns` into `scripts/dmg/` to customize the window and volume icon. The app is **not** signed or notarized (that needs a paid Apple Developer account), so Gatekeeper warns on first launch.
+
 ---
 
 ## Features
