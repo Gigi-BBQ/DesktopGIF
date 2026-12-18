@@ -1,0 +1,137 @@
+{
+  "background" : "pool-cat.png",
+  "gifs" : [
+    {
+      "filePath" : "norm:0.5396,0.7811,0.116,0.1911|bekaglacon.gif",
+      "height" : 0,
+      "id" : "E2137845-EBF5-4275-B2C5-639B10F4F15C",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.4646,0.6067,0.0951,0.1711|carapuce.gif",
+      "height" : 0,
+      "id" : "311677D7-6C9D-4B15-B561-883CFCC85DD5",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 1,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.475,0.74,0.1132,0.1989|givrali.gif",
+      "height" : 0,
+      "id" : "02B27691-7CD1-4059-B283-5BF6ED972D97",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.6542,0.36,0.2104,0.2789|hydragla.gif",
+      "height" : 0,
+      "id" : "D6522812-25B3-4A36-9D74-B509CB892D96",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.1785,0.8189,0.0924,0.1722|lokhlass.gif",
+      "height" : 0,
+      "id" : "16856626-7877-4CBD-846B-CBECA5165EC4",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 1,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.2778,0.7878,0.0917,0.1833|phogleur.gif",
+      "height" : 0,
+      "id" : "0CB8BC74-2B4F-462A-BACB-0D9512EDD50C",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 1,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.1201,0.5489,0.091,0.1678|tiplouf.gif",
+      "height" : 0,
+      "id" : "0602B199-E1F6-44F0-B69C-7B2505566D16",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 1,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.6257,0.8611,0.0931,0.1689|polarhume.gif",
+      "height" : 0,
+      "id" : "197A37C8-CFDA-4586-AE2A-C735046550A6",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 1,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    }
+  ],
+  "groups" : [
+    {
+      "gifIDs" : [
+        "E2137845-EBF5-4275-B2C5-639B10F4F15C",
+        "311677D7-6C9D-4B15-B561-883CFCC85DD5",
+        "02B27691-7CD1-4059-B283-5BF6ED972D97",
+        "D6522812-25B3-4A36-9D74-B509CB892D96",
+        "16856626-7877-4CBD-846B-CBECA5165EC4",
+        "0CB8BC74-2B4F-462A-BACB-0D9512EDD50C",
+        "0602B199-E1F6-44F0-B69C-7B2505566D16",
+        "197A37C8-CFDA-4586-AE2A-C735046550A6"
+      ],
+      "id" : "7C70BEF3-3BF7-4197-88C7-170A56BA2015",
+      "name" : "main"
+    }
+  ],
+  "id" : "6BD9BFCE-0797-4357-9445-FF0F9DB0B476",
+  "isPreset" : true,
+  "name" : "Pokemon Blue",
+  "schemaVersion" : 2
+}

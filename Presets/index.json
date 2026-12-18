@@ -1,0 +1,22 @@
+[
+  {
+    "name" : "Pokemon Basic",
+    "id" : "pokemon-basic"
+  },
+  {
+    "id" : "pink-pokemon",
+    "name" : "Pokemon Pink"
+  },
+  {
+    "name" : "Pokemon Blue",
+    "id" : "blue-pokemon"
+  },
+  {
+    "id" : "city-pokemon",
+    "name" : "Pokemon City"
+  },
+  {
+    "id" : "pokemon-violet",
+    "name" : "Pokemon Violet"
+  }
+]

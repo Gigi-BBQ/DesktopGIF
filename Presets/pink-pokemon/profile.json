@@ -1,0 +1,152 @@
+{
+  "background" : "ligth.jpg",
+  "gifs" : [
+    {
+      "filePath" : "norm:0.6688,0.2089,0.1271,0.21|diancie.gif",
+      "height" : 0,
+      "id" : "92C67038-9B46-4DC4-923D-A8CF5C0B337D",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.05,0.1989,0.116,0.2011|charmina.gif",
+      "height" : 0,
+      "id" : "7FC2C81C-2B29-4553-B9DC-AF4017E97B26",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.2229,0.3756,0.1389,0.2222|excelangue.gif",
+      "height" : 0,
+      "id" : "D3962344-A2C0-498F-A105-925F58D6EF68",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.8222,0.1333,0.1215,0.2011|flagadoss.gif",
+      "height" : 0,
+      "id" : "FBF0866F-9C7F-4903-994D-03D4B8714810",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.7556,0.4122,0.1486,0.2322|mentali.gif",
+      "height" : 0,
+      "id" : "D8CA12EF-DA43-4398-A51D-4231A4BE63F3",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.4208,0.15,0.1076,0.2078|mew.gif",
+      "height" : 0,
+      "id" : "71F7670D-BEC3-4C89-A6E9-7E269B8FF02A",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.5458,0.2056,0.1326,0.2167|nanmeouie.gif",
+      "height" : 0,
+      "id" : "1B06F5E8-5681-4FBA-9F55-5F5182B01C2E",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.2785,0.07,0.1389,0.2222|nymphali.gif",
+      "height" : 0,
+      "id" : "AF9539A6-BAEF-4378-A89E-C5D0D3B56DBC",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    },
+    {
+      "filePath" : "norm:0.1819,0.1767,0.1188,0.2|sucroquin.gif",
+      "height" : 0,
+      "id" : "7773655F-66D7-4D33-9119-D6FFF19D6F22",
+      "isLocked" : true,
+      "isVisible" : true,
+      "playbackSpeed" : 0.75,
+      "positionX" : 0,
+      "positionY" : 0,
+      "screenID" : 0,
+      "screenRelativeX" : 0,
+      "screenRelativeY" : 0,
+      "width" : 0
+    }
+  ],
+  "groups" : [
+    {
+      "gifIDs" : [
+        "92C67038-9B46-4DC4-923D-A8CF5C0B337D",
+        "7FC2C81C-2B29-4553-B9DC-AF4017E97B26",
+        "D3962344-A2C0-498F-A105-925F58D6EF68",
+        "FBF0866F-9C7F-4903-994D-03D4B8714810",
+        "D8CA12EF-DA43-4398-A51D-4231A4BE63F3",
+        "71F7670D-BEC3-4C89-A6E9-7E269B8FF02A",
+        "1B06F5E8-5681-4FBA-9F55-5F5182B01C2E",
+        "AF9539A6-BAEF-4378-A89E-C5D0D3B56DBC",
+        "7773655F-66D7-4D33-9119-D6FFF19D6F22"
+      ],
+      "id" : "44DCF0E3-E305-4190-8415-889672324AC0",
+      "name" : "main"
+    }
+  ],
+  "id" : "5CE7427C-C077-4E0C-AF74-BB00B16AC4DE",
+  "isPreset" : true,
+  "name" : "Pokemon Pink",
+  "schemaVersion" : 2
+}
